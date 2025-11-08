@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+}
+
+/* NAVBAR */
+.navbar{
+    background-color: #FFFFFF;
+}
+.logo-nav {
+    width: 170px;
+}
+
+.linkss {
+    color: black !important;
+    font-size: 15px;
+}
+
+.linkss:hover {
+    font-weight: bolder;
+}
+
+.btn-login {
+    color: black !important;
+    font-size: 15px;
+    border: none;
+    background-color: #FFFFFF !important;
+    padding: 10px;
+}
+.btn-login:hover{
+    border-bottom: 2px solid #FF6600;
+
+}
+
+.btn-signup,
+.Get-start-btn,
+.btn-learn,
+.btn-subscribe {
+    color: #FFFFFF;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    padding-inline: 19px;
+    background-color: #FF6600;
+}
+.btn-signup:hover,
+.Get-start-btn:hover,
+.btn-learn:hover,
+.btn-subscribe:hover{
+    background-color: white;
+    border: 2px solid #FF6600;
+    color: #FF6600;
+    font-weight: 500;
+}
+
+/* Main section  */
+.main-heading {
+    font-size: 55px;
+    font-weight: bolder;
+    color: #0B1B35;
+}
+
+.main-paragrah,
+.sec6-paragrah {
+    font-weight: 500;
+    font-size: 17px;
+    color: #000000;
+}
+
+.main-icon {
+    font-size: 15px;
+    color: #000000;
+    font-weight: 600;
+}
+
+.icon-img {
+    width: 35px;
+}
+
+/* section 2 */
+.p-sec2,
+.sec4-p,
+.sec5-p,
+.sec6-p{
+    color: #a09fa3;
+    font-size: 12px;
+    text-align: center;
+    margin: 5px;
+    letter-spacing: 5px;
+    font-weight: 500;
+}
+
+.heading-sec2,
+.sec4-heading,
+.sec5-heading,
+.sec6-heading {
+    font-size: 30px;
+    font-weight: 500;
+    color: #0B1B35;
+    text-align: center;
+}
+ .cards {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  border-radius: 20px;
+  height: 100%;                /* equal height for all */
+  display: flex;               /* flexbox active */
+  flex-direction: column;      /* vertical layout */
+  justify-content: space-between; /* equal spacing between top & bottom */
+  align-items: center;
+  text-align: center;
+}
+.card1-img {
+    width: 50px;
+}
+
+.card-heading {
+    color: #000000;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.card-p {
+    color: #000000;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+}
+
+/* Section three  */
+.section3 {
+    margin-top: 90px;
+    margin-bottom: 40px;
+}
+
+.sec3-heading {
+    color: #000000;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.sec3-p {
+    line-height: 26px;
+    color: #a09fa3;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.btn-explore {
+    color: #000000;
+    background-color: white;
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    padding: 7px;
+    padding-inline: 25px;
+    border-radius: 30px;
+    border: 1px solid #a09fa3;
+    margin-top: 70px;
+}
+
+/* Section four  */
+.user-img {
+    width: 50px;
+}
+
+.user-text {
+    font-size: 12px;
+    color: #0B1B35;
+    font-weight: 600;
+}
+
+.text2,
+.text3 {
+    padding-bottom: 17px;
+}
+
+.user-name {
+    color: #a09fa3;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+/* section five  */
+.clientId{
+    border: 1px solid #a09fa3;
+    border-radius: 7px;
+}
+.clientimg{
+    width: 80px;
+}
+.ClientName{
+     font-size: 17px;
+    color: #0B1B35;
+    font-weight: 500;
+}
+.Clientwork{
+    color: #a09fa3;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+.icon-main{
+    border-top: 1px solid #a09fa3;    
+}
+.icon-main div {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.icon-main div:nth-child(2) {
+  border-left: 1px solid #a09fa3;
+  border-right: 1px solid #a09fa3;
+}
+.iconss{
+  width: 18px;
+}
+
+/* section 6 */
+.sec6img{
+    width: 330px !important;
+}
+#email{
+    border: none;
+    padding: 15px;
+    padding-left: 80px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    border-radius: 30px;
+    border: 1px solid #a09fa3;
+    /* margin-top: -85px; */
+}
+#email::placeholder{
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000;
+}
+/* Footer section  */
+.F-main{
+    border-bottom: 1px solid #a09fa3 !important;
+}
+.footer-main a,
+.footer-paragrah{
+   text-decoration: none !important;
+   font-size: 14px;
+   color: #000000;
+}
+.footer-paragrah:hover,
+.footer-main a:hover{
+    color: #FF6600;
+}
+.last-paragraph{
+    font-size: 13px;
+    color: #a09fa3;   
+}
